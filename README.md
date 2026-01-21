@@ -1,36 +1,65 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🤖 Sınırsız Yapay Zeka (Boundless AI)
 
-## Getting Started
+Sınırları olmayan yapay zeka asistanınız! Bu proje, modern ve etkileşimli bir AI arayüzü sunarak çeşitli yapay zeka yeteneklerini sergiler.
 
-First, run the development server:
+## ✨ Özellikler
+
+- **💬 Sohbet**: Sınırsız sohbet yetenekleri ile akıllı konuşmalar
+- **💻 Kodlama**: Her programlama dilinde kod oluşturma
+- **🔍 Analiz**: Derin veri analizi ve içgörüler
+- **🎨 Yaratıcı İçerik**: Yaratıcı ve ilham verici içerik üretimi
+- **🔢 Matematik**: Karmaşık matematiksel hesaplamalar
+- **🌐 Çeviri**: Anlık dil çevirisi
+
+## 🚀 Başlangıç
+
+Önce geliştirme sunucusunu başlatın:
 
 ```bash
 npm run dev
-# or
+# veya
 yarn dev
-# or
+# veya
 pnpm dev
-# or
+# veya
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Tarayıcınızda [http://localhost:3000](http://localhost:3000) adresini açın.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🎯 Kullanım
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. **Yetenek Seçimi**: Üst kısımda bulunan 6 farklı AI yeteneğinden birini seçin
+2. **Mesaj Gönderme**: Alttaki metin alanına mesajınızı yazın ve Enter'a basın veya "Gönder" butonuna tıklayın
+3. **Yanıt Alma**: AI asistanınız seçili yeteneğe göre size yanıt verecektir
 
-## Learn More
+## 🛠️ Teknolojiler
 
-To learn more about Next.js, take a look at the following resources:
+- [Next.js 16](https://nextjs.org) - React framework
+- [React 19](https://react.dev) - UI kütüphanesi
+- [TypeScript](https://www.typescriptlang.org) - Tip güvenliği
+- [Tailwind CSS 4](https://tailwindcss.com) - Styling
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🎨 Özellikler
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- ⚡ Hızlı ve akıcı kullanıcı deneyimi
+- 🌙 Karanlık mod desteği
+- 📱 Responsive tasarım
+- 🎭 Animasyonlu etkileşimler
+- 🔄 Gerçek zamanlı mesajlaşma simülasyonu
 
-## Deploy on Vercel
+## 📝 Notlar
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Bu proje, yapay zeka yeteneklerini göstermek için oluşturulmuş bir demo uygulamasıdır. Gerçek AI entegrasyonu eklemek için OpenAI, Anthropic veya benzeri servisleri kullanabilirsiniz.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🤝 Katkıda Bulunma
+
+Katkılarınızı bekliyoruz! Pull request göndermekten çekinmeyin.
+
+## 📄 Lisans
+
+Bu proje açık kaynaklıdır ve özgürce kullanılabilir.
+
+---
+
+**Sınırsız Yapay Zeka** ile geleceği şimdi yaşayın! 🚀
